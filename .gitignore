@@ -1,0 +1,6 @@
+*.exe
+ghz-web.exe
+ghz.exe
+grpcurl.exe
+LICENSE
+.idea/

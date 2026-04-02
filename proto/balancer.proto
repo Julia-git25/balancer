@@ -1,0 +1,21 @@
+//balancer-domain:443 my.custom.server.Service/Method
+
+syntax = "proto3";
+
+package my.custom.server;
+
+option go_package = "github.com/Julia-git25/balancer/proto";
+
+service Service {
+  rpc Method(VideoRequest) returns (VideoResponse);
+}
+
+
+message VideoRequest {
+  string video = 1;
+    }
+
+
+message VideoResponse {
+  string url = 1;
+}
